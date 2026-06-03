@@ -1,0 +1,15 @@
+{
+  "name": "SIMBADA - Sistem Informasi Manajemen Barang Daerah",
+  "short_name": "SIMBADA",
+  "description": "Aplikasi inventaris aset pemerintah daerah",
+  "start_url": "/simbada/",
+  "scope": "/simbada/",
+  "display": "standalone",
+  "background_color": "#0A2463",
+  "theme_color": "#0A2463",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/simbada/assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/simbada/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
